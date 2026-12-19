@@ -1,0 +1,17 @@
+CACHE MANIFEST 
+
+CACHE:
+GoldHEN.svg
+style.css
+goldhen_2.4b19.bin
+index.html
+wobkot\kernel.js
+wobkot\main.js
+wobkot\misc.js
+wobkot\userland.js
+wobkot\worker.js
+wobkot\ps4\afterglow.js
+wobkot\ps4\impl.js
+
+NETWORK:
+*
